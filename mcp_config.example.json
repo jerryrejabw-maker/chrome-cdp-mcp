@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "chrome-cdp": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/chrome-cdp-mcp/dist/index.js"
+      ],
+      "env": {
+        "CHROME_HOST": "127.0.0.1",
+        "CHROME_PORT": "9222"
+      }
+    }
+  }
+}

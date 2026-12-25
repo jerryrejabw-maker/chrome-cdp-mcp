@@ -1,0 +1,27 @@
+{
+  "name": "antigravity-chrome-cdp-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for connecting Antigravity to Google Chrome via Chrome DevTools Protocol (CDP)",
+  "type": "module",
+  "bin": {
+    "antigravity-chrome-cdp-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test:e2e": "node scripts/test-e2e.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "ws": "^8.18.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/ws": "^8.5.14",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
